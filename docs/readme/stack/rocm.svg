@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="90" viewBox="0 0 128 90">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#161B22"/><stop offset="1" stop-color="#0C151D"/></linearGradient></defs>
+<rect x="1" y="1" width="126" height="88" rx="17" fill="url(#g)" stroke="#30424F"/>
+<g transform="translate(48 14)" stroke="#00D9FF" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"><path d="M4 4H28V28H4ZM10 10H22V22H10ZM10 1V4M16 1V4M22 1V4M10 28V31M16 28V31M22 28V31M1 10H4M1 16H4M1 22H4M28 10H31M28 16H31M28 22H31"/></g><text x="64" y="71" text-anchor="middle" fill="#F0F6FC" font-family="Geist,Arial,sans-serif" font-size="15" font-weight="700">ROCm</text></svg>

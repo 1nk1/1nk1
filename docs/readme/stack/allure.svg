@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="90" viewBox="0 0 128 90">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#161B22"/><stop offset="1" stop-color="#0C151D"/></linearGradient></defs>
+<rect x="1" y="1" width="126" height="88" rx="17" fill="url(#g)" stroke="#30424F"/>
+<g transform="translate(48 14)" stroke="#00F5D4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"><path d="M15 3A13 13 0 1 0 29 17H15ZM19 2V13H30Q29 4 19 2Z"/></g><text x="64" y="71" text-anchor="middle" fill="#F0F6FC" font-family="Geist,Arial,sans-serif" font-size="15" font-weight="700">Allure</text></svg>

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="114" viewBox="0 0 400 114">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#161B22"/><stop offset="1" stop-color="#0C151D"/></linearGradient></defs>
+<rect x="1" y="1" width="398" height="112" rx="17" fill="url(#g)" stroke="#30424F"/>
+<text x="21" y="34" text-anchor="start" fill="#F0F6FC" font-family="Geist,Arial,sans-serif" font-size="20" font-weight="700">OpenCode Anthropic Auth</text><text x="21" y="63" text-anchor="start" fill="#B7C9D6" font-family="Geist,Arial,sans-serif" font-size="16" font-weight="500">Handle tool names split across chunks</text><text x="21" y="92" text-anchor="start" fill="#00F5D4" font-family="Geist,Arial,sans-serif" font-size="14" font-weight="700">ex-machina-co  /  #218</text><g transform="translate(349 13)" stroke="#00D9FF" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"><path d="M9 23L23 9H10M23 9V22"/></g></svg>
