@@ -69,7 +69,9 @@ icons = {
         f'<path transform="rotate({a} 16 16)" d="M16 9L22 13V6Q15 -2 9 6L6 11"/>'
         for a in range(0, 360, 60)
     ),
-    "Anthropic": path("M2 26L11 6H15L24 26H19L13 12 7 26ZM9 21H17M21 6L30 26"),
+    "Ollama": path(
+        "M8 12Q4 1 8 2L13 9Q16 8 19 9L24 2Q28 1 24 12C31 22 24 30 16 30S1 22 8 12ZM10 16H11M21 16H22M11 26Q9 20 16 20T21 26M15 24H17"
+    ),
     "ROCm": path(
         "M4 4H28V28H4ZM10 10H22V22H10ZM10 1V4M16 1V4M22 1V4M10 28V31M16 28V31M22 28V31M1 10H4M1 16H4M1 22H4M28 10H31M28 16H31M28 22H31"
     ),
@@ -127,8 +129,8 @@ icons = {
     "C#": badge("C#"),
     "SQL": '<ellipse cx="16" cy="7" rx="12" ry="5"/>'
     + path("M4 7V25Q16 33 28 25V7M4 16Q16 24 28 16"),
-    "OAuth": path(
-        "M15 17A8 8 0 1 1 19 21L10 30H3V23L10 16M20 9A2 2 0 1 0 24 9A2 2 0 1 0 20 9"
+    "Protobuf": path(
+        "M4 3H20L28 11V29H4ZM20 3V11H28M9 15H13M17 15H23M9 20H18M22 20H23M9 25H11M15 25H23"
     ),
     "WebSockets": path(
         "M10 4L2 12 10 20M22 12L30 20 22 28M2 12H21L16 7M30 20H11L16 25"
@@ -160,14 +162,14 @@ panels = [
     ("inference", "AI & GPU computing", ["PyTorch", "NumPy", "ROCm", "HIP"]),
     ("quality", "Quality engineering", ["Playwright", "Pytest", "Vitest", "Allure"]),
     ("platform", "Infrastructure & delivery", ["Docker", "Actions", "Bash", "Ansible"]),
-    ("models", "LLM integration", ["OpenAI", "Anthropic", "MCP", "SSE"]),
+    ("models", "LLM integration", ["OpenAI", "Ollama", "MCP", "SSE"]),
     (
         "data",
         "Databases & vector search",
         ["PostgreSQL", "Redis", "MySQL", "pgvector"],
     ),
     ("clients", "Mobile & desktop", ["Swift", "Flutter", "Electron", "SwiftUI"]),
-    ("interfaces", "API integration", ["OAuth", "WebSockets", "gRPC"]),
+    ("interfaces", "API integration", ["Protobuf", "WebSockets", "gRPC"]),
     ("monitoring", "Observability", ["Prometheus", "Grafana", "Sentry"]),
     ("tooling", "Developer tooling", ["Bun", "Git", "CMake", "Ruff"]),
     ("runtime", "Additional languages", ["Java", "JavaScript", "C#", "SQL"]),

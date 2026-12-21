@@ -64,7 +64,7 @@ for blur, opacity in [(26, 0.27), (8, 0.28), (0, 1)]:
 commands = [
     "Designing software architecture",
     "Building AI systems",
-    "Leading engineering delivery",
+    "Leading technical delivery",
     "Automating quality",
     "Shipping production systems",
 ]
@@ -96,11 +96,11 @@ def hero(t, mobile=False):
         im = canvas
         d = ImageDraw.Draw(im)
         text(d, 224, 343, "1nk1", 60, WHITE, False, True)
-        text(d, 224, 407, "Director of Engineering", 29, MINT, False, True)
+        text(d, 224, 407, "Engineering Lead", 36, MINT, False, True)
         left, y, size = 25, 492, 19
     else:
         text(d, 390, 88, "1nk1", 85)
-        text(d, 394, 165, "Director of Engineering", 35, MINT)
+        text(d, 394, 165, "Engineering Lead", 42, MINT)
         left, y, size = 394, 251, 22
     line(d, [(left, y - 46), (W - 48 if not mobile else 423, y - 46)], "#28424B", 1)
     phase = (5 * t + 0.38) % 5
@@ -115,11 +115,11 @@ def hero(t, mobile=False):
 
 
 steps = [
-    ("Reproduce", "Split a tool name", "read_   |   file"),
-    ("Design", "Find the event boundary", "event  ->  data"),
-    ("Implement", "Join the fragments", "read_  +  file"),
-    ("Test", "Vary the split point", "re  |  ad_file"),
-    ("Review", "Check the output", "read_file"),
+    ("Detect", "Check runtime support", "HIP runtime"),
+    ("Select", "Choose the AMD backend", "ROCm"),
+    ("Transfer", "Copy inputs to the GPU", "host -> device"),
+    ("Compute", "Multiply matrix by vector", "y = A x"),
+    ("Verify", "Compare with a CPU result", "error <= tolerance"),
 ]
 
 
@@ -129,7 +129,7 @@ def flow(t):
     title, detail, example = steps[index]
     im = background_flow.copy()
     d = ImageDraw.Draw(im)
-    text(d, 48, 49, f"0{index + 1} / 05    STREAMING", 20, MINT, True)
+    text(d, 48, 49, f"0{index + 1} / 05    AMD GPU INFERENCE", 20, MINT, True)
     text(d, 46, 112, title, 48)
     text(d, 48, 169, detail, 26, SOFT)
     d.rounded_rectangle((928, 100, 1706, 382), 32, "#0A1119", "#29414E", 2)
@@ -153,10 +153,10 @@ def hero_mobile(t):
 
 
 stages = [
-    ("Strategy", "Choose the outcome.", "Weigh trade-offs and set priorities."),
+    ("Strategy", "Define the goal.", "Weigh technical trade-offs and risks."),
     ("Architecture", "Design the system.", "Define boundaries and failure modes."),
-    ("Planning", "Plan the delivery.", "Align teams on scope and dependencies."),
-    ("Engineering", "Build together.", "Set standards and mentor through review."),
+    ("Planning", "Plan the delivery.", "Break changes into testable steps."),
+    ("Engineering", "Build together.", "Review the design and code with peers."),
     ("Quality", "Test the risks.", "Automate checks at critical boundaries."),
     ("Delivery", "Release in stages.", "Verify each change and plan rollback."),
     (
@@ -222,7 +222,7 @@ def flow_mobile(t):
     im = background_flow.crop((0, 0, 896, 640))
     d = ImageDraw.Draw(im)
     title, detail, example = steps[index]
-    text(d, 32, 40, f"0{index + 1} / 05   STREAMING", 19, MINT, True)
+    text(d, 32, 40, f"0{index + 1} / 05   AMD GPU INFERENCE", 19, MINT, True)
     text(d, 31, 97, title, 44)
     text(d, 32, 147, detail, 24, SOFT)
     d.rounded_rectangle((64, 352, 832, 520), 28, "#0A1119", "#29414E", 2)

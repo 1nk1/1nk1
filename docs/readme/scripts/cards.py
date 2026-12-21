@@ -9,7 +9,7 @@ tiles = [
     (
         "leadership",
         "Engineering Leadership",
-        ("Technical strategy, teams", "and execution"),
+        ("Technical decisions and delivery",),
         "M16 3L21 12 16 10 11 12ZM16 10V17M5 23V17H27V23M16 17V23",
         [(5, 26), (16, 26), (27, 26)],
     ),
@@ -90,24 +90,17 @@ for i, (name, title, detail, path, nodes) in enumerate(tiles):
         ),
     )
 for name, title, detail, ref in [
-    ("juno", "jUno", "Add GPU inference for AMD hardware", "ml-cab  /  #31"),
     (
-        "oauth",
-        "OpenCode Anthropic Auth",
-        "Harden OAuth and response handling",
-        "ex-machina-co  /  #250",
+        "bindings",
+        "jUno · GPU bindings",
+        "Connect Java to ROCm and HIP",
+        "ml-cab  /  #28",
     ),
     (
-        "stream",
-        "OpenCode Anthropic Auth",
-        "Handle tool names split across chunks",
-        "ex-machina-co  /  #218",
-    ),
-    (
-        "tests",
-        "G37Project",
-        "Add REST tests and Allure reporting",
-        "SeleniumQALight  /  #269",
+        "juno",
+        "jUno · Inference backend",
+        "Integrate and test AMD GPU inference",
+        "ml-cab  /  #31",
     ),
 ]:
     write(

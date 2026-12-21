@@ -3,19 +3,20 @@
     <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="docs/readme/hero-mobile.png">
     <source media="(max-width: 600px)" srcset="docs/readme/hero-mobile.gif">
     <source media="(prefers-reduced-motion: reduce)" srcset="docs/readme/hero.png">
-    <img src="docs/readme/hero.gif" width="900" alt="1nk1 — Director of Engineering. Designing architecture, building AI systems, leading delivery, automating quality and shipping production systems.">
+    <img src="docs/readme/hero.gif" width="900" alt="1nk1 — Engineering Lead. Designing software architecture, building AI systems, leading technical delivery, automating quality and shipping production systems.">
   </picture>
 </p>
 
-<h1 align="center">Director of Engineering · Hands-on Software Architect · AI Systems</h1>
+<h1 align="center">Engineering Lead</h1>
 
 <p align="center">
-  <strong>Engineering leadership. Technical depth. End-to-end delivery.</strong>
+  <strong>Software Architecture · AI Systems · Quality Engineering</strong><br>
+  Building reliable systems. Leading technical delivery. Staying hands-on.
 </p>
 
-I lead engineering initiatives and build production systems across AI, distributed applications, developer infrastructure and quality engineering.
+I work as a QA Tech Lead and build software across AI systems, developer infrastructure and distributed applications.
 
-I set technical strategy, design systems and lead delivery. I stay hands-on with full-stack development, GPU inference, automation frameworks and developer tooling.
+My work spans software architecture, quality engineering, automation and technical delivery. I stay hands-on with backend development, GPU inference, developer tools and engineering infrastructure.
 
 I believe engineering leadership starts with understanding the systems we build.
 
@@ -30,7 +31,7 @@ I believe engineering leadership starts with understanding the systems we build.
 ## Engineering expertise
 
 <p align="center">
-  <a href="#engineering-leadership"><img src="docs/readme/tiles/leadership.svg" width="396" alt="Engineering Leadership — Technical strategy, teams and execution"></a>
+  <a href="#engineering-leadership"><img src="docs/readme/tiles/leadership.svg" width="396" alt="Engineering Leadership — Technical decisions and delivery"></a>
   <a href="#from-strategy-to-production"><img src="docs/readme/tiles/architecture.svg" width="396" alt="Software Architecture — Distributed systems and scalable platforms"></a>
   <a href="#ai-engineering"><img src="docs/readme/tiles/ai.svg" width="396" alt="AI &amp; Machine Learning — LLMs, RAG and GPU inference"></a>
   <a href="#technology-stack"><img src="docs/readme/tiles/fullstack.svg" width="396" alt="Full-Stack Engineering — Web, backend, mobile and desktop"></a>
@@ -52,7 +53,7 @@ I believe engineering leadership starts with understanding the systems we build.
 </p>
 
 - **Strategy → Architecture.** I start with the outcome, weigh trade-offs and define how the system should behave when a dependency fails.
-- **Planning → Engineering.** I coordinate work across teams, clarify ownership and mentor engineers through design and code reviews.
+- **Planning → Engineering.** I break changes into testable steps and work through design and code reviews with other engineers.
 - **Quality → Delivery.** I turn engineering standards into automated checks and plan releases with a way to roll back.
 - **Operations → Improvement.** I use production behavior and incident reviews to decide what to improve next.
 
@@ -67,7 +68,7 @@ I believe engineering leadership starts with understanding the systems we build.
 
 I work on LLM integration and orchestration, AI agents and developer tools. In retrieval-augmented generation (RAG), embeddings and vector search help select context. Automated tests can evaluate retrieval, tool calls and the streamed answer separately.
 
-Two examples from my public work: [connecting Java to AMD GPUs through ROCm and HIP](https://github.com/ml-cab/juno/pull/31) and [handling tool names split across streaming events](https://github.com/ex-machina-co/opencode-anthropic-auth/pull/218).
+My engineering work spans GPU-accelerated inference, distributed systems, developer infrastructure and automated quality engineering. I focus on building reliable systems and taking them from architecture through production delivery.
 
 ## Technology stack
 
@@ -84,7 +85,7 @@ Two examples from my public work: [connecting Java to AMD GPUs through ROCm and 
 <summary><strong>LLM integration, databases and vector search</strong></summary>
 
 <p align="center">
-  <img src="docs/readme/stack/models.svg" width="396" alt="LLM integration: OpenAI, Anthropic, MCP, server-sent events">
+  <img src="docs/readme/stack/models.svg" width="396" alt="LLM integration: OpenAI, Ollama, MCP, server-sent events">
   <img src="docs/readme/stack/data.svg" width="396" alt="Databases and vector search: PostgreSQL, Redis, MySQL, pgvector">
 </p>
 
@@ -97,7 +98,7 @@ Two examples from my public work: [connecting Java to AMD GPUs through ROCm and 
 
 <p align="center">
   <img src="docs/readme/stack/clients.svg" width="396" alt="Mobile and desktop: Swift, Flutter, Electron, SwiftUI">
-  <img src="docs/readme/stack/interfaces.svg" width="396" alt="API integration: OAuth, WebSockets, gRPC">
+  <img src="docs/readme/stack/interfaces.svg" width="396" alt="API integration: Protocol Buffers, WebSockets, gRPC">
 </p>
 
 **UI development:** Dart, Tailwind CSS, Radix UI and Framer Motion.
@@ -133,24 +134,22 @@ Two examples from my public work: [connecting Java to AMD GPUs through ROCm and 
     <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="docs/readme/flow-mobile.png">
     <source media="(max-width: 600px)" srcset="docs/readme/flow-mobile.gif">
     <source media="(prefers-reduced-motion: reduce)" srcset="docs/readme/flow.png">
-    <img src="docs/readme/flow.gif" width="900" alt="Reproduce, design, implement, test and review a streaming fix.">
+    <img src="docs/readme/flow.gif" width="900" alt="AMD GPU inference: detect the runtime, select a backend, transfer data, run matrix-vector multiplication and verify the result.">
   </picture>
 </p>
 
-**Example: [a tool name split across two streaming chunks](https://github.com/ex-machina-co/opencode-anthropic-auth/pull/218).** Reproduce the split, decide when the name is complete, implement the change, test different split points, then review the result against the original failure.
+**AMD GPU inference.** Detect the available runtime and select a backend. On the ROCm path, move the inputs to GPU memory and run the matrix-vector operation. Compare the result with a CPU reference within a numerical tolerance.
 
 ## Selected contributions
 
-These are my merged pull requests in projects maintained by others.
+Two merged contributions to jUno, a distributed inference project. The first adds the Java bindings for AMD GPUs. The second connects the backend to the inference engine and tests backend selection and numerical results.
 
 <p align="center">
-  <a href="https://github.com/ml-cab/juno/pull/31"><img src="docs/readme/projects/juno.svg" width="396" alt="jUno #31 — add AMD GPU inference through Java and ROCm"></a>
-  <a href="https://github.com/ex-machina-co/opencode-anthropic-auth/pull/250"><img src="docs/readme/projects/oauth.svg" width="396" alt="OpenCode Anthropic Auth #250 — harden OAuth and response handling"></a>
-  <a href="https://github.com/ex-machina-co/opencode-anthropic-auth/pull/218"><img src="docs/readme/projects/stream.svg" width="396" alt="OpenCode Anthropic Auth #218 — handle tool names split across chunks"></a>
-  <a href="https://github.com/SeleniumQALight/G37Project/pull/269"><img src="docs/readme/projects/tests.svg" width="396" alt="G37Project #269 — add REST tests and Allure reporting"></a>
+  <a href="https://github.com/ml-cab/juno/pull/28"><img src="docs/readme/projects/bindings.svg" width="396" alt="jUno #28 — connect Java to ROCm and HIP on AMD GPUs"></a>
+  <a href="https://github.com/ml-cab/juno/pull/31"><img src="docs/readme/projects/juno.svg" width="396" alt="jUno #31 — integrate GPU inference and test backend selection"></a>
 </p>
 
-**[18 merged public pull requests](https://github.com/search?q=author%3A1nk1+is%3Apr+is%3Amerged+is%3Apublic+-user%3A1nk1&type=pullrequests) across 3 upstream repositories** as of 21 December 2026. This counts contributions outside my account and excludes my forks.
+**18 merged public pull requests across 3 upstream repositories** as of 21 December 2026. This counts contributions outside my account and excludes my forks.
 
 ## Contact
 
