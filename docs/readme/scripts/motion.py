@@ -3,6 +3,7 @@
 import math
 import random
 import subprocess
+import textwrap
 from functools import cache
 from pathlib import Path
 from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageFilter, ImageSequence
@@ -60,21 +61,23 @@ line(d, [(191, 200), (246, 200)], CYAN, 11)
 for blur, opacity in [(26, 0.27), (8, 0.28), (0, 1)]:
     glow = mark.filter(ImageFilter.GaussianBlur(blur))
     base = ImageChops.add(base, glow.point(lambda v: v * opacity))
-d = ImageDraw.Draw(base)
-text(d, 453, 60, "SOFTWARE ENGINEER", 21, MINT, True)
-text(d, 446, 133, "1nk1", 101)
-line(d, [(453, 205), (839, 205)], "#28424B", 1)
-text(d, 453, 250, ">", 29, MINT, True)
+commands = [
+    "Designing software architecture",
+    "Building AI systems",
+    "Leading engineering delivery",
+    "Automating quality",
+    "Shipping production systems",
+]
 rng = random.Random(17)
-dust = [(rng.random(), rng.gauss(0, 1), rng.random(), rng.random()) for _ in range(540)]
+dust = [(rng.random(), rng.gauss(0, 1), rng.random(), rng.random()) for _ in range(390)]
 
 
-def hero(t):
+def hero(t, mobile=False):
     im = base.copy()
     d = ImageDraw.Draw(im)
     for start, z, lum, hue in dust:
         p = (start + t) % 1
-        x = 213 + 221 * p
+        x = 213 + 174 * p
         y = 160 + z * (12 + 64 * p) + 18 * math.sin(7 * p + math.tau * t)
         k = lum * math.sin(math.pi * p) ** 0.65 * (1 - p) ** 0.7
         if k < 0.06 or abs(y - 160) > 145:
@@ -87,11 +90,27 @@ def hero(t):
         a = math.radians(37 + 286 * u)
         x, y = 191 + 121 * math.cos(a), 160 + 121 * math.sin(a)
         dot(d, x, y, min(3.6, u * 50, (1 - u) * 50), CYAN)
-    command = "design / build / test"
-    part = command[: int(len(command) * min(1, 0.29 + t * 1.8, 0.29 + (1 - t) * 4))]
-    text(d, 488, 250, part, 26, SOFT, True)
-    x = 495 + font(26, True).getlength(part) / 2
-    d.rectangle((2 * x, 475, 2 * x + 24, 525), MINT)
+    if mobile:
+        canvas = Image.new("RGB", (896, 1096), "#080D12")
+        canvas.paste(im.crop((0, 0, 896, 624)))
+        im = canvas
+        d = ImageDraw.Draw(im)
+        text(d, 224, 343, "1nk1", 60, WHITE, False, True)
+        text(d, 224, 407, "Director of Engineering", 29, MINT, False, True)
+        left, y, size = 25, 492, 19
+    else:
+        text(d, 390, 88, "1nk1", 85)
+        text(d, 394, 165, "Director of Engineering", 35, MINT)
+        left, y, size = 394, 251, 22
+    line(d, [(left, y - 46), (W - 48 if not mobile else 423, y - 46)], "#28424B", 1)
+    phase = (5 * t + 0.38) % 5
+    command = commands[int(phase)]
+    u = phase % 1
+    part = command[: int(len(command) * min(1, u / 0.30, (1 - u) / 0.14))]
+    text(d, left, y, ">", size, MINT, True)
+    text(d, left + size, y, part, size, SOFT, True)
+    x = left + size + font(size, True).getlength(part) / 2 + 3
+    d.rectangle((2 * x, 2 * y - 18, 2 * x + 18, 2 * y + 18), MINT)
     return im
 
 
@@ -130,11 +149,71 @@ background_flow = background()
 
 
 def hero_mobile(t):
-    frame = hero(t)
-    im = Image.new("RGB", (896, 1024), "#080D12")
-    im.paste(frame.crop((0, 0, 888, 636)), (4, 0))
-    im.paste(frame.crop((898, 67, 1754, 387)), (20, 610))
-    im.paste(frame.crop((898, 445, 1754, 560)), (20, 882))
+    return hero(t, True)
+
+
+stages = [
+    ("Strategy", "Choose the outcome.", "Weigh trade-offs and set priorities."),
+    ("Architecture", "Design the system.", "Define boundaries and failure modes."),
+    ("Planning", "Plan the delivery.", "Align teams on scope and dependencies."),
+    ("Engineering", "Build together.", "Set standards and mentor through review."),
+    ("Quality", "Test the risks.", "Automate checks at critical boundaries."),
+    ("Delivery", "Release in stages.", "Verify each change and plan rollback."),
+    (
+        "Operations",
+        "Keep services reliable.",
+        "Monitor infrastructure and investigate failures.",
+    ),
+    ("Improvement", "Learn from production.", "Turn feedback into the next decision."),
+]
+
+
+def leadership(t, mobile=False):
+    i = int(t * 8)
+    title, action, detail = stages[i]
+    im = background_flow.crop((0, 0, 896, 792)) if mobile else background_flow.copy()
+    d = ImageDraw.Draw(im)
+    x = 30 if mobile else 45
+    text(d, x, 38, f"0{i + 1} / 08   ENGINEERING LEADERSHIP", 17, MINT, True)
+    text(d, x, 98, title, 44 if mobile else 50)
+    text(d, x, 157, action, 26, WHITE)
+    for n, part in enumerate(textwrap.wrap(detail, 32 if mobile else 60)):
+        text(d, x, 195 + n * 26, part, 20, SOFT)
+    # A continuous track connects decisions to the next cycle.
+    if mobile:
+        pts = [(50 + 116 * j, 286) for j in range(4)] + [
+            (398 - 116 * j, 353) for j in range(4)
+        ]
+    else:
+        pts = [(63 + 110 * j, 257) for j in range(8)]
+        for j, (name, *_) in enumerate(stages):
+            text(d, pts[j][0], 296, name, 15, SOFT if j != i else WHITE, False, True)
+    line(d, pts, "#345360", 3)
+    u = (1 - math.cos(math.pi * (8 * t - i))) / 2
+    a, b = pts[i], pts[min(7, i + 1)]
+    line(
+        d,
+        pts[: i + 1] + [(a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u)],
+        MINT,
+        3,
+    )
+    for j, (px, py) in enumerate(pts):
+        if i == j:
+            dot(d, px, py, 23, "#16525A")
+        dot(d, px, py, 16, MINT if j <= i else "#314755")
+        text(d, px, py, str(j + 1), 18, "#080D12" if j <= i else WHITE, False, True)
+    if not mobile:
+        for j in range(8):
+            angle = math.tau * j / 8 - math.pi / 2
+            end = angle + math.pi * 0.23
+            d.arc(
+                (1330, 50, 1666, 386),
+                math.degrees(angle),
+                math.degrees(end),
+                MINT if j <= i else "#21404C",
+                10,
+            )
+        text(d, 749, 110, f"0{i + 1}", 53, CYAN, True, True)
     return im
 
 
@@ -185,7 +264,9 @@ def render(name, draw, count, still):
         print(name, gif.n_frames, dest.stat().st_size)
 
 
-render("hero", hero, 100, 60)
+render("hero", hero, 110, 0)
 render("flow", flow, 120, 76)
-render("hero-mobile", hero_mobile, 100, 60)
+render("hero-mobile", hero_mobile, 110, 0)
 render("flow-mobile", flow_mobile, 120, 76)
+render("leadership", leadership, 192, 7)
+render("leadership-mobile", lambda t: leadership(t, True), 192, 7)

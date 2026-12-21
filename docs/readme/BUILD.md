@@ -5,6 +5,7 @@ Geist Regular and Bold, and Geist Mono Regular installed locally.
 
 ```sh
 python3 -B docs/readme/scripts/cards.py
+python3 -B docs/readme/scripts/stack.py
 python3 -B docs/readme/scripts/motion.py
 ```
 
