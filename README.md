@@ -77,7 +77,7 @@ My engineering work spans GPU-accelerated inference, distributed systems, develo
   <img src="docs/readme/stack/frontend.svg" width="396" alt="Frontend: React, Next.js, Vue, Vite">
   <img src="docs/readme/stack/backend.svg" width="396" alt="Backend and APIs: Node.js, FastAPI, Pydantic, REST">
   <img src="docs/readme/stack/inference.svg" width="396" alt="AI and GPU computing: PyTorch, NumPy, AMD ROCm, HIP">
-  <img src="docs/readme/stack/quality.svg" width="396" alt="Quality engineering: Playwright, Pytest, Vitest, Allure">
+  <img src="docs/readme/stack/quality.svg" width="396" alt="Quality engineering: Playwright, Pytest, Vitest">
   <img src="docs/readme/stack/platform.svg" width="396" alt="Infrastructure and delivery: Docker, GitHub Actions, Bash, Ansible">
 </p>
 
