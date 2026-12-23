@@ -93,7 +93,6 @@ icons = {
     ),
     "Pytest": path("M2 9H30M6 4H26M6 14V24M12 14V29M18 14V23M24 14V19"),
     "Vitest": path("M2 17L12 27 29 9M15 3L7 14H13L12 20 22 8H16Z"),
-    "Allure": path("M15 3A13 13 0 1 0 29 17H15ZM19 2V13H30Q29 4 19 2Z"),
     "Docker": path(
         "M2 16H24Q27 16 30 12Q27 27 13 27Q4 27 2 16ZM6 16V11H21V16M11 16V6H16V16M25 15L24 10 28 13M8 20H9"
     ),
@@ -160,7 +159,7 @@ panels = [
     ("frontend", "Frontend engineering", ["React", "Next.js", "Vue", "Vite"]),
     ("backend", "Backend & APIs", ["Node.js", "FastAPI", "Pydantic", "REST"]),
     ("inference", "AI & GPU computing", ["PyTorch", "NumPy", "ROCm", "HIP"]),
-    ("quality", "Quality engineering", ["Playwright", "Pytest", "Vitest", "Allure"]),
+    ("quality", "Quality engineering", ["Playwright", "Pytest", "Vitest"]),
     ("platform", "Infrastructure & delivery", ["Docker", "Actions", "Bash", "Ansible"]),
     ("models", "LLM integration", ["OpenAI", "Ollama", "MCP", "SSE"]),
     (
